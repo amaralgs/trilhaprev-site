@@ -13,20 +13,26 @@
 <meta property="og:title" content="TrilhaPrev – Simulador de aposentadoria com seus dados só seus">
 <meta property="og:description" content="Planeje a aposentadoria no seu ritmo. Cálculos no seu aparelho, dados cifrados de ponta a ponta.">
 <meta property="og:url" content="https://trilhaprev.werker.com.br/">
-<meta property="og:image" content="https://trilhaprev.werker.com.br/icon.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://trilhaprev.werker.com.br/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Duas figuras estilizadas caminham de mãos dadas por uma trilha ao pôr do sol, com o nome TrilhaPrev.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://trilhaprev.werker.com.br/assets/share.jpg">
 <link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TrilhaPrev","applicationCategory":"FinanceApplication","operatingSystem":"iOS","description":"Simulador de aposentadoria para iPhone: carteira, FGTS, renda e premissas, com cálculos no aparelho e dados cifrados de ponta a ponta.","inLanguage":"pt-BR","url":"https://trilhaprev.werker.com.br/","author":{"@type":"Person","name":"Gilberto Amaral"},"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TrilhaPrev","applicationCategory":"FinanceApplication","operatingSystem":"iOS","description":"Simulador de aposentadoria para iPhone: carteira, FGTS, renda e premissas, com cálculos no aparelho e dados cifrados de ponta a ponta.","inLanguage":"pt-BR","url":"https://trilhaprev.werker.com.br/","author":{"@type":"Person","name":"Gilberto Amaral"},"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL","availability":"https://schema.org/PreOrder"}}
 </script>
 </head>
 <body>
-<a class="skip" href="#features">Ir para o conteúdo</a>
+<a class="skip" href="#phases">Ir para o conteúdo</a>
 
 <header class="topbar"><div class="in">
-  <a class="brand" href="./"><img src="icon.png" alt="" width="26" height="26">TrilhaPrev</a>
+  <a class="brand" href="./"><img src="logo-64.png" alt="" width="26" height="26">TrilhaPrev</a>
   <nav aria-label="Principal">
     <a class="hide-sm" href="#features">Recursos</a>
+    <a class="hide-sm" href="metodo.html">Como calculamos</a>
+    <a class="hide-sm" href="faq.html">Perguntas</a>
     <a class="hide-sm" href="#privacy">Privacidade</a>
     <a href="#get">Baixar o app</a>
   </nav>
@@ -35,7 +41,7 @@
 <main>
 <section class="scene" id="scene" aria-label="Uma trilha que atravessa a vida: um casal caminha de mãos dadas e a cena passa dos 28 aos 85 anos">
   <div class="sticky">
-    <h1 class="lines"><span class="a">Hoje, o primeiro passo.</span><span class="b">Amanhã, <em>liberdade para escolher.</em></span></h1>
+    <h1 class="lines"><span class="a">Hoje, o primeiro passo.</span> <span class="b">Amanhã, <em>liberdade para escolher.</em></span></h1>
 
     <div class="stage" role="img" aria-label="Duas figuras estilizadas caminham de mãos dadas por uma trilha que sobe em direção ao horizonte. Ao longo da trilha o dia avança, uma árvore cresce e uma casa surge. Elas seguem em pé, ativas e juntas; só o cabelo vai ficando prateado.">
       <svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
@@ -133,7 +139,7 @@
   <div class="wrap">
     <p class="eyebrow">Recursos</p>
     <h2>Seu plano de aposentadoria, no seu bolso.</h2>
-    <p class="lead">O TrilhaPrev mostra, com as premissas que você define, até onde o seu patrimônio pode levar o seu futuro.</p>
+    <p class="lead">O TrilhaPrev mostra, com as premissas que você define, até onde o seu patrimônio pode levar o seu futuro. <a href="metodo.html">Veja como calculamos</a>.</p>
     <div class="grid">
       <div class="card"><span class="ico" aria-hidden="true">🧭</span><h3>Um plano, não um palpite</h3><p>Projeta a aposentadoria a partir de renda, aportes, inflação e rendimentos que você mesmo escolhe.</p></div>
       <div class="card"><span class="ico" aria-hidden="true">💼</span><h3>Sua carteira inteira</h3><p>Reais, dólar, euro e cripto, com a cotação do dia em que você registra.</p></div>
@@ -165,7 +171,7 @@
     <p class="lead">Nem o dono do app consegue ler o seu plano. Não guardamos seu e-mail nem dados pessoais.</p>
     <div class="grid">
       <div class="card"><h3>Cifrado no aparelho</h3><p>Os dados saem do seu aparelho já cifrados (AES-256-GCM). Só a sua senha ou a sua chave de recuperação abrem.</p></div>
-      <div class="card"><h3>Só o necessário</h3><p>Mês e ano de nascimento, sexo (para o cálculo atuarial) e, se quiser, um apelido. Nada de CPF, endereço ou dados bancários.</p></div>
+      <div class="card"><h3>Só o necessário</h3><p>Mês e ano de nascimento, sexo (define a regra de idade mínima e de contribuição do INSS) e, se quiser, um apelido. Nada de CPF, endereço ou dados bancários.</p></div>
       <div class="card"><h3>Atenção à chave</h3><p>Sem a senha e sem a chave de recuperação, ninguém recupera os dados, nem nós. É o preço de um segredo de verdade.</p></div>
     </div>
     <p class="small" style="margin-top:22px">Não prometemos anonimato absoluto: o Google e a Apple sabem que você usa o app para entrar. <a href="privacy.html">Leia a política de privacidade completa</a>.</p>
@@ -178,15 +184,18 @@
     <h2>Em breve na App Store.</h2>
     <p class="lead" style="margin-left:auto;margin-right:auto">Para iPhone, em português. Estamos nos testes finais.</p>
     <div class="row">
-      <span class="btn soon" role="note">Em breve na App Store</span>
+      <a class="btn primary" href="mailto:contato@amaral.pro?subject=Avise-me%20do%20TrilhaPrev">Quero ser avisado do lançamento</a>
     </div>
-    <p class="small" style="margin-top:18px">O TrilhaPrev é uma simulação e não é recomendação de investimento. Também não substitui o cálculo oficial do INSS (Meu INSS): as regras de aposentadoria mudam e dependem do seu histórico de contribuições.</p>
+    <p class="small" style="margin-top:18px">Ainda não está na App Store. Escreva para ser avisado quando for lançado. <a href="faq.html">Perguntas frequentes</a>.</p>
+    <p class="small">O TrilhaPrev é uma simulação e não é recomendação de investimento. Também não substitui o cálculo oficial do INSS (Meu INSS): as regras de aposentadoria mudam e dependem do seu histórico de contribuições.</p>
   </div>
 </section>
 </main>
 
 <footer><div class="wrap">
   <span class="grow">© 2026 Gilberto Amaral</span>
+  <a href="metodo.html">Como calculamos</a>
+  <a href="faq.html">Perguntas</a>
   <a href="about.html">Sobre</a>
   <a href="privacy.html">Privacidade</a>
   <a href="mailto:contato@amaral.pro">Contato</a>

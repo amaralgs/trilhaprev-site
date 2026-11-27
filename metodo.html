@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como calculamos – TrilhaPrev</title>
+<meta name="description" content="O método do TrilhaPrev, passo a passo: inflação, retornos reais, FGTS, INSS líquido, retiradas até a idade-limite e as premissas padrão. Tudo calculado no seu aparelho.">
+<link rel="canonical" href="https://trilhaprev.werker.com.br/metodo.html">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#14102e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Como calculamos – TrilhaPrev">
+<meta property="og:description" content="O método do TrilhaPrev, passo a passo: inflação, retornos reais, FGTS, INSS líquido, retiradas até a idade-limite e as premissas padrão. Tudo calculado no seu aparelho.">
+<meta property="og:url" content="https://trilhaprev.werker.com.br/metodo.html">
+<meta property="og:image" content="https://trilhaprev.werker.com.br/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Duas figuras estilizadas caminham de mãos dadas por uma trilha ao pôr do sol, com o nome TrilhaPrev.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://trilhaprev.werker.com.br/assets/share.jpg">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Como o TrilhaPrev calcula a sua aposentadoria", "inLanguage": "pt-BR", "url": "https://trilhaprev.werker.com.br/metodo.html", "dateModified": "2026-11-27", "author": {"@type": "Person", "name": "Gilberto Amaral"}, "about": "Simulação de aposentadoria com premissas do usuário"}
+</script>
+</head>
+<body>
+<header class="topbar"><div class="in">
+  <a class="brand" href="./"><img src="logo-64.png" alt="" width="26" height="26">TrilhaPrev</a>
+  <nav aria-label="Principal">
+    <a class="hide-sm" href="./#features">Recursos</a>
+    <a class="hide-sm" href="metodo.html">Como calculamos</a>
+    <a class="hide-sm" href="faq.html">Perguntas</a>
+    <a href="./#get">Baixar o app</a>
+  </nav>
+</div></header>
+<main class="page">
+  <h1>Como calculamos</h1>
+  <p class="meta">Atualizado em 27 de novembro de 2026 · Valores padrão da versão 1.0 do app</p>
+  <p>O TrilhaPrev compara duas coisas: o patrimônio que você terá na aposentadoria e o patrimônio que a renda mensal desejada exige. Tudo é calculado <strong>em reais de hoje</strong> (poder de compra de hoje) e <strong>no seu aparelho</strong>. O servidor não calcula nada.</p>
+  <p class="callout">O resultado é uma simulação a partir das premissas que você escolhe. Não é recomendação de investimento e não substitui o cálculo oficial do INSS (Meu INSS).</p>
+
+  <h2>O que você informa</h2>
+  <ul>
+    <li>Mês e ano de nascimento, sexo e a idade em que pretende se aposentar.</li>
+    <li>A renda mensal que quer ter (a meta), em reais de hoje, e o aporte mensal.</li>
+    <li>Sua carteira em R$, US$, € e cripto, o saldo do FGTS e o seu salário.</li>
+    <li>A estimativa do seu benefício bruto do INSS. Esse número vem de você: o app ainda não o calcula.</li>
+    <li>Premissas por ano: inflação e retorno real de cada tipo de investimento, e a idade-limite do plano.</li>
+  </ul>
+
+  <h2>Premissas padrão</h2>
+  <p>Todas podem ser mudadas ano a ano. Os valores abaixo valem para um perfil novo:</p>
+  <table>
+    <tr><th>Premissa</th><th>Padrão</th></tr>
+    <tr><td>Inflação (IPCA)</td><td>5% ao ano</td></tr>
+    <tr><td>Retorno real em reais</td><td>5% ao ano</td></tr>
+    <tr><td>Retorno real em dólar, euro e cripto</td><td>2% ao ano</td></tr>
+    <tr><td>Retorno real na aposentadoria</td><td>5% ao ano</td></tr>
+    <tr><td>Depósito mensal no FGTS</td><td>8% do salário</td></tr>
+    <tr><td>Idade-limite do plano</td><td>90 anos</td></tr>
+    <tr><td>Reajuste salarial previsto</td><td>5% ao ano</td></tr>
+  </table>
+  <p>“Retorno real” é o ganho acima da inflação. Um rendimento de 10% com inflação de 5% dá 4,76% reais. Se você informa retornos já líquidos de taxas e impostos, a conta os considera.</p>
+
+  <h2>Passo 1 · A inflação</h2>
+  <p>Para cada mês, o app usa o IPCA realizado quando ele já foi publicado (índice do IBGE, que o servidor busca em fontes públicas). Para os meses futuros, usa a premissa que você definiu para o ano. Se a sua previsão para o ano em curso ficar abaixo do IPCA que já aconteceu, o app ajusta o resto do ano. Quando você “fecha” um ano com a inflação real, esse número vale.</p>
+
+  <h2>Passo 2 · Seus investimentos até a aposentadoria</h2>
+  <p>A partir do último registro da sua carteira, cada parte (reais, dólar, euro e cripto) cresce mês a mês com o retorno real do ano. O aporte mensal soma-se à parte em reais. Valores em moeda estrangeira são convertidos pela cotação do dia em que você fez o registro (o app sugere a PTAX do Banco Central; a cripto é cotada em dólar). Registros antigos <strong>nunca mudam</strong> quando você altera uma premissa: só o futuro é recalculado.</p>
+
+  <h2>Passo 3 · O FGTS</h2>
+  <p>O saldo cresce pelo rendimento do seu último registro. Se ele não existir, usa-se cerca de 0,25% ao mês (por volta de 3% ao ano mais a TR). A cada mês entra a parcela do salário que você define (padrão 8%). No fim, o saldo é trazido a reais de hoje pela inflação do período.</p>
+
+  <h2>Passo 4 · A aposentadoria</h2>
+  <ol>
+    <li><strong>INSS líquido:</strong> o benefício bruto que você estimou menos o imposto de renda pela tabela progressiva em vigor. A tabela e a parcela isenta para maiores de 65 anos (padrão R$ 1.903,98) vêm de um pacote de regras assinado, que o app confere antes de usar.</li>
+    <li><strong>Retirada mensal:</strong> é a diferença entre a sua meta e o INSS líquido, em reais de hoje.</li>
+    <li><strong>Patrimônio necessário:</strong> é o valor presente de todas as retiradas, da idade de aposentadoria até a idade-limite, descontadas pelo retorno real da aposentadoria.</li>
+    <li><strong>Resultado:</strong> patrimônio total (investimentos mais FGTS, em reais de hoje) menos o necessário. Positivo é sobra, negativo é falta. O app também mostra a <em>renda máxima sustentável</em>: a maior meta mensal que o seu patrimônio sustenta até a idade-limite.</li>
+  </ol>
+
+  <h2>O papel do sexo e da idade-limite</h2>
+  <p>O sexo define a regra permanente do INSS usada como referência no app (Emenda Constitucional 103/2019): idade mínima de 62 anos e 15 de contribuição para mulheres, 65 anos e 20 de contribuição para homens. <strong>O TrilhaPrev não usa tábua de mortalidade</strong>: a duração do plano é a idade-limite que você escolhe.</p>
+
+  <h2>O que o TrilhaPrev não faz</h2>
+  <ul>
+    <li>Não calcula o seu benefício do INSS (a estimativa vem de você).</li>
+    <li>Não prevê o mercado: retornos e inflação futuros são premissas suas.</li>
+    <li>Não indica produtos nem recomenda investimentos.</li>
+  </ul>
+
+  <h2>Quando as regras mudam</h2>
+  <p>A tabela do imposto de renda e a isenção vêm de um pacote de regras versionado e assinado. Quando ele muda, o app recalcula no seu aparelho e, se a sua estimativa mudou de forma relevante, avisa na próxima abertura. Mudanças que exigem uma versão nova do app aparecem como pedido de atualização.</p>
+
+  <p>Dúvidas rápidas estão em <a href="faq.html">Perguntas frequentes</a>. Sobre os seus dados, veja a <a href="privacy.html">política de privacidade</a>.</p>
+</main>
+<footer><div class="wrap">
+  <span class="grow">© 2026 Gilberto Amaral</span>
+  <a href="metodo.html">Como calculamos</a>
+  <a href="faq.html">Perguntas</a>
+  <a href="about.html">Sobre</a>
+  <a href="privacy.html">Privacidade</a>
+  <a href="mailto:contato@amaral.pro">Contato</a>
+</div></footer>
+</body>
+</html>

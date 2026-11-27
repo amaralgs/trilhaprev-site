@@ -102,3 +102,15 @@ footer .grow { flex: 1; min-width: 200px; }
 .legB { animation-direction: alternate-reverse; }
 @keyframes step { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
 @media (prefers-reduced-motion: reduce) { .legA, .legB { animation: none; } }
+
+/* ajustes da auditoria (nov/2026) */
+@media (prefers-color-scheme: dark) { .skip { color: #0f0e14; } }
+.lead a, .small a, .page a, .card a, .phases a { text-decoration: underline; text-underline-offset: 2px; }
+.page table { border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 15px; }
+.page th, .page td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.page th { color: var(--muted); font-weight: 600; font-size: 13px; letter-spacing: .03em; text-transform: uppercase; }
+.page details { border: 1px solid var(--line); border-radius: 14px; padding: 4px 18px; margin: 10px 0; background: var(--bg-alt); }
+.page details summary { cursor: pointer; font-weight: 600; padding: 12px 0; list-style-position: outside; }
+.page details[open] summary { margin-bottom: 2px; }
+.page details p { margin: 0 0 14px; color: var(--muted); }
+.callout { border-left: 4px solid var(--accent); background: var(--bg-alt); padding: 12px 16px; border-radius: 0 12px 12px 0; margin: 18px 0; font-size: 15.5px; }

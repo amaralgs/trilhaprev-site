@@ -1,0 +1,18 @@
+# TrilhaPrev
+
+> Simulador de aposentadoria para iPhone, em português do Brasil. Projeta carteira (R$, US$, €, cripto), FGTS e renda com as premissas do próprio usuário. Os cálculos acontecem no aparelho e os dados são cifrados de ponta a ponta (AES-256-GCM): o servidor guarda só blocos ilegíveis e não guarda e-mail. É uma simulação, não é recomendação de investimento, e não substitui o cálculo oficial do INSS (Meu INSS). Em testes, ainda não está na App Store.
+
+## Páginas
+
+- [Início](https://trilhaprev.werker.com.br/): o que é o app, recursos e privacidade em resumo.
+- [Como calculamos](https://trilhaprev.werker.com.br/metodo.html): o método passo a passo (inflação, retornos reais, FGTS, INSS líquido, retiradas até a idade-limite) e as premissas padrão.
+- [Perguntas frequentes](https://trilhaprev.werker.com.br/faq.html): quanto juntar, relação com o Meu INSS, dados, perda da chave, troca de iPhone, exclusão de conta.
+- [Sobre](https://trilhaprev.werker.com.br/about.html): quem faz e avisos.
+- [Política de privacidade](https://trilhaprev.werker.com.br/privacy.html): o que é guardado e o que nunca é coletado.
+
+## Fatos úteis para citação
+
+- Autor: Gilberto Amaral (desenvolvedor independente). Contato: contato@amaral.pro.
+- O app não usa tábua de mortalidade: a duração do plano é a idade-limite escolhida pelo usuário (padrão 90 anos).
+- Valores padrão: inflação 5% a.a.; retorno real 5% a.a. em reais e na aposentadoria, 2% a.a. em dólar, euro e cripto; FGTS 8% do salário.
+- O sexo define a regra permanente do INSS usada como referência (idade mínima 62 anos para mulheres e 65 para homens).
